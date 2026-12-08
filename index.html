@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOHISCAN 27 | Toppenish High School Annual</title>
+<link rel="icon" href="favicon-T-64.png">
+<style>
+:root{--maroon:#822336;--maroon-deep:#5c1726;--maroon-tint:#f3e6e9;--ink:#1e1719;--muted:#6d5f63;--paper:#fcfafa;--line:#e4d6da}
+@media (prefers-color-scheme:dark){:root{--ink:#f5eef0;--muted:#c4b4b9;--paper:#1b1517;--line:#4a3a3f;--maroon-tint:#2c1d22}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Google Sans Flex","Google Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--maroon);color:#fff;padding:22px 16px}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+header .wrap{display:flex;align-items:center;gap:14px;padding:0}
+header svg{width:56px;height:auto;flex:none}
+h1{font-size:1.45rem;line-height:1.15;margin:0}
+main{padding:24px 0 40px}
+.lead{font-size:1.1rem;margin:0 0 20px}
+.step{background:#fff0;border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.step h2{font-size:1.05rem;margin:0 0 6px;color:var(--maroon)}
+@media (prefers-color-scheme:dark){.step h2{color:#e7a3b3}}
+.step p{margin:0 0 12px;color:var(--muted)}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:999px;padding:13px 18px;border:2px solid var(--maroon);background:var(--maroon);color:#fff}
+.btn.quiet{background:transparent;color:var(--maroon)}
+@media (prefers-color-scheme:dark){.btn.quiet{color:#e7a3b3;border-color:#e7a3b3}}
+.tip{background:var(--maroon-tint);border-radius:14px;padding:14px 16px;font-size:.95rem}
+.tip strong{display:block;margin-bottom:4px}
+.tip ul{margin:4px 0 0 18px;padding:0}
+footer{padding:0 0 32px;color:var(--muted);font-size:.9rem}
+a{color:var(--maroon)}
+@media (prefers-color-scheme:dark){a{color:#e7a3b3}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="25 25 540 517.57"><polygon fill="#000" points="565 267.25 565 25 25 25 25 267.25 187.97 267.25 187.97 356.22 136.89 356.22 136.89 542.57 453.11 542.57 453.11 356.22 402.03 356.22 402.03 267.25 565 267.25"/><polygon fill="#d1d3d4" points="535.81 239.29 535.81 52.95 54.19 52.95 54.19 239.29 190.41 239.29 190.41 183.39 217.16 183.39 217.16 384.18 166.08 384.18 166.08 514.61 423.92 514.61 423.92 384.18 372.84 384.18 372.84 183.39 399.6 183.39 399.6 239.29 535.81 239.29"/><polygon fill="#822336" points="343.65 155.44 428.78 155.44 428.78 211.34 506.62 211.34 506.62 80.9 83.38 80.9 83.38 211.34 161.22 211.34 161.22 155.44 246.35 155.44 246.35 412.13 195.27 412.13 195.27 486.66 394.73 486.66 394.73 412.13 343.65 412.13 343.65 155.44"/></svg><h1>Toppenish High School<br>Annual 2026&ndash;27</h1></div></header>
+<main><div class="wrap">
+  <p class="lead">Welcome to the digital yearbook. You need your <strong>school Google account</strong> to see the photos.</p>
+
+  <div class="step">
+    <h2>Step 1. Sign in with your school account</h2>
+    <p>Use HelloID, then come back to this page.</p>
+    <a class="btn quiet" href="https://tsd.helloid.com/directoryauthentication/login/d99cdd06-8589-45c9-a709-f92aaf42cace" target="_blank" rel="noopener">Sign in with HelloID</a>
+  </div>
+
+  <div class="step">
+    <h2>Step 2. Open the yearbook</h2>
+    <p>This opens TOHISCAN 27.</p>
+    <a class="btn" id="open" href="#">Open the yearbook</a>
+  </div>
+
+  <div class="tip">
+    <strong>Seeing &ldquo;Sorry, unable to open the file&rdquo; or blank photos?</strong>
+    Your phone or browser is probably signed into a different Google account (like a personal one).
+    <ul>
+      <li>Open this page in a private / incognito tab, sign in with your school account only, and try again.</li>
+      <li>Or sign out of your other Google accounts first.</li>
+    </ul>
+  </div>
+</div></main>
+<footer><div class="wrap">Questions or feedback? Email <a href="mailto:thsphotos@toppenish.wednet.edu">thsphotos@toppenish.wednet.edu</a></div></footer>
+<script>
+/* Paste your yearbook's exact /exec link between the quotes. */
+var YEARBOOK_URL = 'PASTE_YEARBOOK_LINK_HERE';
+document.getElementById('open').href = YEARBOOK_URL;
+</script>
+</body></html>
