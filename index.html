@@ -33,17 +33,37 @@ a{color:var(--maroon)}
 .primary{margin:0 0 14px}
 .backup{font-size:.95rem;color:var(--muted);margin:0 0 18px}
 .backup a{font-weight:600}
-.lead{margin-bottom:18px}
+.notice{border:2px solid var(--maroon);border-radius:14px;padding:14px 16px;margin:0 0 18px;background:var(--maroon-tint)}
+.notice strong{display:block;font-size:1.15rem;color:var(--maroon);margin-bottom:4px}
+@media (prefers-color-scheme:dark){.notice{border-color:#e7a3b3}.notice strong{color:#e7a3b3}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="25 25 540 517.57"><polygon fill="#000" points="565 267.25 565 25 25 25 25 267.25 187.97 267.25 187.97 356.22 136.89 356.22 136.89 542.57 453.11 542.57 453.11 356.22 402.03 356.22 402.03 267.25 565 267.25"/><polygon fill="#d1d3d4" points="535.81 239.29 535.81 52.95 54.19 52.95 54.19 239.29 190.41 239.29 190.41 183.39 217.16 183.39 217.16 384.18 166.08 384.18 166.08 514.61 423.92 514.61 423.92 384.18 372.84 384.18 372.84 183.39 399.6 183.39 399.6 239.29 535.81 239.29"/><polygon fill="#822336" points="343.65 155.44 428.78 155.44 428.78 211.34 506.62 211.34 506.62 80.9 83.38 80.9 83.38 211.34 161.22 211.34 161.22 155.44 246.35 155.44 246.35 412.13 195.27 412.13 195.27 486.66 394.73 486.66 394.73 412.13 343.65 412.13 343.65 155.44"/></svg><h1>Toppenish High School<br>Annual 2026&ndash;27</h1></div></header>
 <main><div class="wrap">
-  <p class="lead">Welcome to the digital yearbook. Sign in with your <strong>school Google account</strong> if you are asked.</p>
+  <div class="notice" role="note">
+    <strong>School login required</strong>
+    You must be signed in to your <b>school Google account</b> before the yearbook will open. Sign in through <b>HelloID</b>, then open a Google app like <b>Gmail</b> or <b>Drive</b> first. Personal Google accounts will not work.
+  </div>
 
-  <div class="primary"><a class="btn" id="open" href="https://script.google.com/a/macros/toppenish.wednet.edu/s/AKfycbxTmdGdfXmRukzEJXdmJBR6Pnlj5K8DiN1pSKKrCDiKycY31P2f7LZwZtLb10rFCsaE/exec" rel="noopener noreferrer" referrerpolicy="no-referrer">Open the yearbook</a></div>
+  <div class="step">
+    <h2>1. Sign in with HelloID</h2>
+    <p>Use your school username and password.</p>
+    <a class="btn quiet" href="https://tsd.helloid.com/directoryauthentication/login/d99cdd06-8589-45c9-a709-f92aaf42cace" target="_blank" rel="noopener">Sign in with HelloID</a>
+  </div>
 
-  <p class="backup">Asked to sign in and not sure how? <a href="https://tsd.helloid.com/directoryauthentication/login/d99cdd06-8589-45c9-a709-f92aaf42cace" target="_blank" rel="noopener">Sign in with HelloID</a>, open the Google app there, then come back and tap the button again.</p>
+  <div class="step">
+    <h2>2. Open Gmail or Drive</h2>
+    <p>On your HelloID page, tap a Google app like <b>Gmail</b> or <b>Drive</b> and let it open. This turns on your school Google account. The yearbook will not open until you do this.</p>
+  </div>
+
+  <div class="step">
+    <h2>3. Open the yearbook</h2>
+    <p>Come back to this page and tap the button.</p>
+    <a class="btn" id="open" href="https://script.google.com/a/macros/toppenish.wednet.edu/s/AKfycbxTmdGdfXmRukzEJXdmJBR6Pnlj5K8DiN1pSKKrCDiKycY31P2f7LZwZtLb10rFCsaE/exec" rel="noopener noreferrer" referrerpolicy="no-referrer">Open the yearbook</a>
+  </div>
+
+  <p class="backup">Already have Gmail or Drive open on this device with your school account? Skip to step 3.<br>Families: the yearbook is open to students and staff for now. Family access is coming in late winter or early spring.</p>
 
   <div class="tip">
     <strong>Still seeing &ldquo;Sorry, unable to open the file&rdquo; or blank photos?</strong>
