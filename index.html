@@ -30,39 +30,30 @@ main{padding:24px 0 40px}
 footer{padding:0 0 32px;color:var(--muted);font-size:.9rem}
 a{color:var(--maroon)}
 @media (prefers-color-scheme:dark){a{color:#e7a3b3}}
+.primary{margin:0 0 14px}
+.backup{font-size:.95rem;color:var(--muted);margin:0 0 18px}
+.backup a{font-weight:600}
+.lead{margin-bottom:18px}
 </style>
 </head>
 <body>
 <header><div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="25 25 540 517.57"><polygon fill="#000" points="565 267.25 565 25 25 25 25 267.25 187.97 267.25 187.97 356.22 136.89 356.22 136.89 542.57 453.11 542.57 453.11 356.22 402.03 356.22 402.03 267.25 565 267.25"/><polygon fill="#d1d3d4" points="535.81 239.29 535.81 52.95 54.19 52.95 54.19 239.29 190.41 239.29 190.41 183.39 217.16 183.39 217.16 384.18 166.08 384.18 166.08 514.61 423.92 514.61 423.92 384.18 372.84 384.18 372.84 183.39 399.6 183.39 399.6 239.29 535.81 239.29"/><polygon fill="#822336" points="343.65 155.44 428.78 155.44 428.78 211.34 506.62 211.34 506.62 80.9 83.38 80.9 83.38 211.34 161.22 211.34 161.22 155.44 246.35 155.44 246.35 412.13 195.27 412.13 195.27 486.66 394.73 486.66 394.73 412.13 343.65 412.13 343.65 155.44"/></svg><h1>Toppenish High School<br>Annual 2026&ndash;27</h1></div></header>
 <main><div class="wrap">
-  <p class="lead">Welcome to the digital yearbook. You need your <strong>school Google account</strong> to see the photos.</p>
+  <p class="lead">Welcome to the digital yearbook. Sign in with your <strong>school Google account</strong> if you are asked.</p>
 
-  <div class="step">
-    <h2>Step 1. Sign in with your school account</h2>
-    <p>Sign in with HelloID, then tap the <strong>Google</strong> app (or Gmail/Drive) inside HelloID. When Google opens signed in, come back to this page. <strong>Already signed in with your school account? <a href="#step2">Skip to Step 2.</a></strong></p>
-    <a class="btn quiet" href="https://tsd.helloid.com/directoryauthentication/login/d99cdd06-8589-45c9-a709-f92aaf42cace" target="_blank" rel="noopener">Sign in with HelloID</a>
-  </div>
+  <div class="primary"><a class="btn" id="open" href="https://script.google.com/a/macros/toppenish.wednet.edu/s/AKfycbxTmdGdfXmRukzEJXdmJBR6Pnlj5K8DiN1pSKKrCDiKycY31P2f7LZwZtLb10rFCsaE/exec" rel="noopener noreferrer" referrerpolicy="no-referrer">Open the yearbook</a></div>
 
-  <div class="step" id="step2">
-    <h2>Step 2. Open the yearbook</h2>
-    <p>This opens TOHISCAN 27.</p>
-    <a class="btn" id="open" href="#" rel="noopener noreferrer" referrerpolicy="no-referrer">Open the yearbook</a>
-  </div>
+  <p class="backup">Asked to sign in and not sure how? <a href="https://tsd.helloid.com/directoryauthentication/login/d99cdd06-8589-45c9-a709-f92aaf42cace" target="_blank" rel="noopener">Sign in with HelloID</a>, open the Google app there, then come back and tap the button again.</p>
 
   <div class="tip">
-    <strong>Seeing &ldquo;Sorry, unable to open the file&rdquo; or blank photos?</strong>
-    Your phone or browser is probably signed into a different Google account (like a personal one).
+    <strong>Still seeing &ldquo;Sorry, unable to open the file&rdquo; or blank photos?</strong>
+    Your phone or browser is probably using a different Google account, like a personal one.
     <ul>
-      <li>Sign out of your other Google accounts (go to <b>accounts.google.com</b>, tap your picture, choose <b>Sign out</b>), then sign in again with HelloID in Step 1.</li>
+      <li>Sign out of your other Google accounts (go to <b>accounts.google.com</b>, tap your picture, choose <b>Sign out</b>), then tap the button again.</li>
       <li>On a computer, use the profile picture at the top right of Chrome to switch to your school profile.</li>
       <li>Still stuck? Email us at the address below.</li>
     </ul>
   </div>
 </div></main>
 <footer><div class="wrap">Questions or feedback? Email <a href="mailto:thsphotos@toppenish.wednet.edu">thsphotos@toppenish.wednet.edu</a></div></footer>
-<script>
-/* Paste your yearbook's exact /exec link between the quotes. */
-var YEARBOOK_URL = 'https://script.google.com/a/macros/toppenish.wednet.edu/s/AKfycbxTmdGdfXmRukzEJXdmJBR6Pnlj5K8DiN1pSKKrCDiKycY31P2f7LZwZtLb10rFCsaE/exec';
-document.getElementById('open').href = YEARBOOK_URL;
-</script>
 </body></html>
